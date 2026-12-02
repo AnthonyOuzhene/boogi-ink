@@ -68,7 +68,7 @@ const ArtistSection = ({ artist, variant = 'short', id, eyebrow = "L'artiste der
                 // Le hash #artiste fait défiler L'atelier jusqu'à sa section (voir useScrollToHash)
                 : <Link to="/atelier#artiste" className="btn btn--primary">Découvrir son parcours</Link>}
               {salon?.instagramUrl && (
-                <a href={salon.instagramUrl} target="_blank" rel="noreferrer" className="btn btn--ghost">
+                <a href={salon.instagramUrl} target="_blank" rel="noreferrer" className="btn btn--ghost btn--instagram">
                   <FaInstagram size={20} aria-hidden="true" /> Suivre sur Instagram
                 </a>
               )}
